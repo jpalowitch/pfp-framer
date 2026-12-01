@@ -2,8 +2,7 @@ import { Component, effect, ElementRef, OnInit, signal, viewChild, ViewChild } f
 import { FrameStageComponent } from './frame-stage/frame-stage.component';
 
 const frames = [
-  'IALU-Support-Photo-Frame.png',
-  'IALU-Support-Photo-Frame-v002.png'
+  'IALU-Logo-Photoframe-Full-v003.png',
 ]
 
 @Component({
